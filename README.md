@@ -1,6 +1,6 @@
 # Hi, I'm Ana 👋
 
-I'm a software developer with experience in full-stack development, technical application support and production troubleshooting.
+I'm a software developer with experience in full-stack development, business requirements analysis, application support and production troubleshooting.
 
 ## Stack
 **Frontend:** JavaScript (ES6+), Vue.js, React, HTML, CSS/Sass  
